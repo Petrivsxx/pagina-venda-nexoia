@@ -12,15 +12,15 @@ export interface PlanConfig {
 }
 
 /**
- * Substitua pelos seus links reais de checkout da Cakto e pelo número do WhatsApp.
+ * Links oficiais de checkout da Cakto e contato de suporte.
  */
 export const CAKTO_CHECKOUT_URLS = {
-  mensal: 'https://pay.cakto.com.br/nexo-ia-mensal',
-  anual: 'https://pay.cakto.com.br/nexo-ia-anual',
+  mensal: 'https://pay.cakto.com.br/swo6vki_1519618',
+  anual: 'https://pay.cakto.com.br/4q6yrrb_1519818',
 } as const;
 
 export const WHATSAPP_SUPPORT_URL =
-  'https://wa.me/5511999999999?text=Ol%C3%A1%2C%20tenho%20uma%20d%C3%BAvida%20sobre%20a%20Nexo%20IA.';
+  'https://wa.me/5543988461887?text=Ol%C3%A1%2C%20tenho%20uma%20d%C3%BAvida%20sobre%20a%20Nexo%20IA.';
 
 export const PLANS: PlanConfig[] = [
   {
